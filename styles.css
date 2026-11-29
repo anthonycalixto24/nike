@@ -11,6 +11,8 @@ body {
   color: #ffffff;            /* Pure white text */
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
   padding-top: 70px;             /* Outer breathing room around the page edges */
 }
 
