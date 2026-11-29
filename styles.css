@@ -11,11 +11,17 @@ body {
   color: #ffffff;            /* Pure white text */
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
-  margin-top: 1.5rem;
-  margin-bottom: 1.5rem;
   padding-top: 70px;             /* Outer breathing room around the page edges */
 }
 
+.container {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-color: #17a2b8; /* Info color border */
+  border-width: 0.2rem; 
+  border-radius: 0.5rem; /* Rounded corners */
+
+}
 
 .card {
   color: #000000;
@@ -61,8 +67,5 @@ body {
 
 nav {
   margin-bottom: 1.5rem;
-  border-color: #17a2b8; /* Info color border */
-  border-width: 0.2rem; 
-  border-radius: 0.5rem; /* Rounded corners */
 }
 
