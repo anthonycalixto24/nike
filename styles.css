@@ -15,14 +15,14 @@ body {
 }
 
 .container {
-  border-color: #17a2b8; /* Info color border */
+  border-color: #e42443; /* Info color border */
   border-width: 0.2rem; 
   border-radius: 0.5rem; /* Rounded corners */
 }
 
 .card {
   color: #000000;
-  border-color: #17a2b8; /* Info color border */
+  border-color: #e42443; /* Info color border */
   border-width: 0.2rem; 
   border-radius: 0.5rem; /* Rounded corners */
   margin-top: 1.5rem;
@@ -67,6 +67,7 @@ nav {
 }
 
 h1 {
+  color:#e42443;
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
 }
@@ -77,6 +78,7 @@ p {
 }
 
 h3 {
+  color:#e42443;
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
 }
