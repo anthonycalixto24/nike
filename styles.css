@@ -14,10 +14,9 @@ body {
   padding-top: 70px;             /* Outer breathing room around the page edges */
 }
 
-.container {
-  border-color: #e42443; /* Info color border */
-  border-width: 0.2rem; 
-  border-radius: 0.5rem; /* Rounded corners */
+
+section {
+  scroll-margin-top: 80px;
 }
 
 .card {
